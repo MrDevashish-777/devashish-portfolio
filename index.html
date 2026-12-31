@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T. Devashish Pillay — Full-Stack, Backend, Cloud &amp; Applied AI Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of T. Devashish Pillay — 2026 B.Tech CSE graduate (CGPA 8.55/10), IEEE-published researcher, and solo builder of the Alvestt fintech platform across FastAPI, React Native (Expo), Amazon Bedrock, Razorpay/GST billing, and AWS ECS Fargate."
+  />
+  <meta name="author" content="T. Devashish Pillay" />
+  <meta name="theme-color" content="#0B0F14" id="meta-theme-color" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="T. Devashish Pillay — Full-Stack, Backend, Cloud &amp; Applied AI Engineer" />
+  <meta
+    property="og:description"
+    content="Solo end-to-end builder of Alvestt (AWS ECS Fargate, DocumentDB, FastAPI, Expo, Amazon Bedrock, Razorpay + GST billing) and IEEE-published researcher (99.99% biometric fusion accuracy)."
+  />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="T. Devashish Pillay — Engineering Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Production fintech systems, AWS cloud architecture, and applied AI. B.Tech CSE '26 · IEEE Published."
+  />
+
+  <!-- Inline Favicon (Monogram D) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230B0F14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='8' fill='none' stroke='%23D4A359' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='32' font-weight='600' fill='%23F2EFE9'%3ED%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Fraunces, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tdp-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', saved === 'light' ? '#F6F4EE' : '#0B0F14');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Minimal Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="T. Devashish Pillay — Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-mark">T.D.P.</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#case-study">Case Study</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          class="btn btn-outline btn-sm header-resume"
+          href="assets/T_Devashish_Pillay_Resume_2026.pdf"
+          download="T_Devashish_Pillay_Resume_2026.pdf"
+        >
+          <span>Resume PDF</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon-menu-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-menu-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#case-study">01 · Case Study</a>
+        <a href="#experience">02 · Experience</a>
+        <a href="#projects">03 · Projects</a>
+        <a href="#stack">04 · Stack</a>
+        <a href="#research">05 · Research</a>
+        <a href="#contact">06 · Contact</a>
+        <a
+          class="btn btn-primary mobile-drawer-cta"
+          href="assets/T_Devashish_Pillay_Resume_2026.pdf"
+          download="T_Devashish_Pillay_Resume_2026.pdf"
+        >
+          Download Resume (PDF)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow-pill reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Full-Time Roles · 2026 Graduate</span>
+            </p>
+
+            <h1 id="hero-title" class="hero-title reveal">
+              T. Devashish Pillay
+            </h1>
+
+            <p class="hero-role reveal">
+              Full-Stack Engineer building production backends, AWS cloud infrastructure, and applied AI systems.
+            </p>
+
+            <p class="hero-intro reveal">
+              Solo end-to-end architect of <strong>Alvestt</strong> — spanning async FastAPI microservices, Expo/React Native mobile, Razorpay &amp; GST billing, Amazon Bedrock AI, and AWS ECS Fargate. IEEE-published researcher with a 2026 B.Tech in CSE (8.55/10).
+            </p>
+
+            <div class="hero-cta-row reveal">
+              <a href="#case-study" class="btn btn-primary">
+                <span>View Alvestt Case Study</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                </svg>
+              </a>
+              <a
+                href="assets/T_Devashish_Pillay_Resume_2026.pdf"
+                download="T_Devashish_Pillay_Resume_2026.pdf"
+                class="btn btn-outline"
+              >
+                <span>Download Resume (PDF)</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-links reveal" aria-label="Direct profiles and email">
+              <a
+                href="https://github.com/MrDevashish-777"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.99 10.99 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <span class="link-sep" aria-hidden="true">/</span>
+              <a
+                href="https://www.linkedin.com/in/devashishpillay/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <span class="link-sep" aria-hidden="true">/</span>
+              <button
+                type="button"
+                class="text-link copy-email-trigger"
+                data-email="devashishpillay777@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="copy-label">Copy Email</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Architectural Engineering Dossier (Right Column) -->
+          <aside class="hero-dossier reveal" aria-label="Production engineering snapshot">
+            <div class="dossier-header">
+              <span class="mono-label">ENGINEERING DOSSIER</span>
+              <span class="dossier-badge">
+                <span class="status-dot status-dot-static" aria-hidden="true"></span>
+                ap-south-1
+              </span>
+            </div>
+
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Flagship System</dt>
+                <dd>Alvestt <span class="muted">· Web &amp; Google Play</span></dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Ownership Scope</dt>
+                <dd>Backend · Mobile · AI · Payments · AWS</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Primary Stack</dt>
+                <dd>FastAPI · TypeScript · Next.js · Expo</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Cloud Runtime</dt>
+                <dd>ECS Fargate · DocumentDB · Redis · OIDC</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Recognition</dt>
+                <dd>“Outstanding” Cert · IEEE Mar 2026</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Location</dt>
+                <dd>Nagpur, India <span class="muted">· Relocate / Remote</span></dd>
+              </div>
+            </dl>
+
+            <a href="#architecture" class="dossier-footer-link">
+              <span>Inspect live Alvestt topology</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6"></path>
+              </svg>
+            </a>
+          </aside>
+        </div>
+
+        <!-- Verified Proof Strip -->
+        <div class="proof-strip reveal" role="region" aria-label="Verified engineering metrics">
+          <div class="proof-item">
+            <span class="proof-value">8</span>
+            <span class="proof-label">Containerized AWS ECS Microservices</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">6</span>
+            <span class="proof-label">Live Financial Asset Classes</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">316+</span>
+            <span class="proof-label">Production Commits (2,071 monorepo)</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">99.99%</span>
+            <span class="proof-label">IEEE Biometric Fusion Accuracy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Featured Case Study: Alvestt -->
+    <section class="section case-study-section" id="case-study" aria-labelledby="case-study-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="section-tag">FEATURED CASE STUDY</span>
+          </div>
+          <div class="section-header-split">
+            <div>
+              <h2 id="case-study-heading" class="section-title">Alvestt</h2>
+              <p class="section-lead">
+                Multi-asset fintech platform built solo end-to-end at Planitt Solutions (<code>Jan 2026 – Dec 2026</code>) — spanning the core FastAPI backend, Expo/React Native mobile app, Trado AI assistant, Razorpay &amp; GST billing engine, and AWS ECS Fargate infrastructure, with minor contributions to the Next.js web frontend.
+              </p>
+            </div>
+            <div class="case-meta-links">
+              <div class="case-meta-item">
+                <span class="mono-label">PRODUCTION</span>
+                <a href="https://alvestt.com" target="_blank" rel="noopener noreferrer" class="mono-value-link">
+                  alvestt.com
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+              </div>
+              <div class="case-meta-item">
+                <span class="mono-label">ANDROID APP</span>
+                <span class="mono-value">com.alvestt.alvesttapp</span>
+              </div>
+              <div class="case-meta-item">
+                <span class="mono-label">CLOUD REGION</span>
+                <span class="mono-value">AWS ap-south-1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Feature: Interactive Alvestt Production Architecture Explorer -->
+        <div class="arch-explorer reveal" id="architecture">
+          <div class="arch-topbar">
+            <div class="arch-topbar-left">
+              <span class="arch-topbar-heading">
+                <span class="status-dot status-dot-static" aria-hidden="true"></span>
+                <span class="arch-title">Alvestt Production Architecture Explorer</span>
+              </span>
+              <span class="arch-subtitle">AWS ap-south-1 · Solo Deployment</span>
+            </div>
+            <p class="arch-hint">
+              Select any node to inspect ownership, stack &amp; production details
+            </p>
+          </div>
+
+          <div class="arch-layout">
+            <!-- Interactive Diagram Canvas -->
+            <div class="arch-canvas-wrap">
+              <div class="arch-canvas" id="arch-canvas" role="group" aria-label="Interactive AWS architecture diagram of Alvestt">
+                <!-- Dynamic SVG Connectors rendered cleanly by script.js -->
+                <svg class="arch-wires" id="arch-wires" aria-hidden="true"></svg>
+
+                <!-- Tier 1: Edge & Clients -->
+                <div class="arch-col" data-tier="edge">
+                  <div class="arch-tier-label">01 · Edge &amp; Ingress</div>
+                  <div class="arch-col-body">
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="clients"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">CLIENTS</span>
+                      <span class="node-chip">iOS · Android · Web</span>
+                    </span>
+                    <span class="node-title">Expo App / Next.js Web</span>
+                    <span class="node-sub">alvestt.com · com.alvestt.alvesttapp</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="alb"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">INGRESS</span>
+                      <span class="node-chip">HTTPS · ACM · WAF</span>
+                    </span>
+                    <span class="node-title">ALB (HTTPS / ACM)</span>
+                    <span class="node-sub">api.planitt.in · chat.planitt.in</span>
+                  </button>
+                  </div>
+                </div>
+
+                <!-- Tier 2: Core Compute -->
+                <div class="arch-col" data-tier="compute">
+                  <div class="arch-tier-label">02 · ECS Fargate Compute</div>
+                  <div class="arch-col-body">
+
+                  <button
+                    type="button"
+                    class="arch-node is-selected"
+                    data-node="appbackend"
+                    aria-pressed="true"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">ECS FARGATE</span>
+                      <span class="node-chip node-chip-live">Core API</span>
+                    </span>
+                    <span class="node-title">appbackend</span>
+                    <span class="node-sub">FastAPI · 28 routes · 55 services</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="trado"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">ECS FARGATE</span>
+                      <span class="node-chip node-chip-accent">AI · SSE</span>
+                    </span>
+                    <span class="node-title">trado-backend</span>
+                    <span class="node-sub">Amazon Bedrock · Prompt Caching</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="cicd"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">DELIVERY</span>
+                      <span class="node-chip">Zero-Secret</span>
+                    </span>
+                    <span class="node-title">GitHub Actions OIDC → ECR</span>
+                    <span class="node-sub">Automated builds &amp; ECS rollouts</span>
+                  </button>
+                  </div>
+                </div>
+
+                <!-- Tier 3: Data, Workers & Billing -->
+                <div class="arch-col" data-tier="data">
+                  <div class="arch-tier-label">03 · Data &amp; Pipelines</div>
+                  <div class="arch-col-body">
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="docdb"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">DATA STORE</span>
+                      <span class="node-chip">Private · TLS</span>
+                    </span>
+                    <span class="node-title">AWS DocumentDB</span>
+                    <span class="node-sub">Signals · Users · Invoices · Logs</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="redis"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">CACHE</span>
+                      <span class="node-chip">Private · TLS</span>
+                    </span>
+                    <span class="node-title">ElastiCache Redis</span>
+                    <span class="node-sub">Logical DB caching · Rate limits</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="pipelines"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">WORKERS</span>
+                      <span class="node-chip node-chip-live">~70% Spot</span>
+                    </span>
+                    <span class="node-title">6 Asset Pipelines</span>
+                    <span class="node-sub">Fargate Spot + Windows EC2 (MT5)</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="arch-node"
+                    data-node="payments"
+                    aria-pressed="false"
+                  >
+                    <span class="node-meta">
+                      <span class="node-layer">REVENUE</span>
+                      <span class="node-chip node-chip-accent">Compliance</span>
+                    </span>
+                    <span class="node-title">Razorpay &amp; GST Engine</span>
+                    <span class="node-sub">HMAC webhooks · PDF · GSTR-1 CSV</span>
+                  </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="arch-legend" aria-hidden="true">
+                <span class="legend-item">
+                  <span class="legend-line legend-line-active"></span>
+                  Connected path for selected node
+                </span>
+                <span class="legend-item">
+                  <span class="legend-line legend-line-base"></span>
+                  Internal TLS / VPC link
+                </span>
+                <span class="legend-item">
+                  <span class="legend-line legend-line-dashed"></span>
+                  CI/CD image &amp; deploy flow
+                </span>
+              </div>
+            </div>
+
+            <!-- Live Inspector Panel -->
+            <aside
+              class="arch-inspector"
+              id="arch-inspector"
+              aria-live="polite"
+              aria-label="Selected architecture node details"
+            >
+              <div class="inspector-top">
+                <span class="inspector-badge" id="inspector-badge">ECS Fargate · Core API</span>
+                <span class="inspector-step" id="inspector-step">03 / 09</span>
+              </div>
+
+              <h3 class="inspector-title" id="inspector-title">appbackend (FastAPI)</h3>
+              <p class="inspector-endpoint" id="inspector-endpoint">api.planitt.in → ECS Service</p>
+
+              <div class="inspector-block">
+                <h4 class="inspector-label">Solo Ownership</h4>
+                <p id="inspector-ownership"></p>
+              </div>
+
+              <div class="inspector-block">
+                <h4 class="inspector-label">Tech Stack</h4>
+                <ul class="pill-list" id="inspector-stack"></ul>
+              </div>
+
+              <div class="inspector-block">
+                <h4 class="inspector-label">Production Details</h4>
+                <ul class="inspector-bullets" id="inspector-details"></ul>
+              </div>
+
+              <div class="inspector-impact">
+                <h4 class="inspector-label">Engineering Impact</h4>
+                <p id="inspector-impact"></p>
+              </div>
+
+              <div class="inspector-nav">
+                <button type="button" class="btn btn-outline btn-xs" id="inspector-prev" aria-label="Inspect previous node">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"></path></svg>
+                  <span>Previous</span>
+                </button>
+                <button type="button" class="btn btn-outline btn-xs" id="inspector-next" aria-label="Inspect next node">
+                  <span>Next Node</span>
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Key Highlights Row (Unified Hairline Grid) -->
+        <div class="highlights-grid reveal" aria-label="Alvestt engineering highlights">
+          <article class="highlight-cell">
+            <span class="highlight-num">01</span>
+            <h3 class="highlight-title">Cloud &amp; FinOps</h3>
+            <p class="highlight-body">
+              ECS Fargate + Spot workers (~70% cost savings), private subnets, Cloud Map discovery, Secrets Manager, zero-downtime Render → AWS cutover, and GitHub Actions OIDC → ECR.
+            </p>
+          </article>
+          <article class="highlight-cell">
+            <span class="highlight-num">02</span>
+            <h3 class="highlight-title">Trado AI (Bedrock)</h3>
+            <p class="highlight-body">
+              Nova Pro/Lite/Micro with prompt caching (10× cheaper prefix reads), SSE streaming, multimodal chart-screenshot analysis, Groq fallback, and atomic credit metering with 402 paywall.
+            </p>
+          </article>
+          <article class="highlight-cell">
+            <span class="highlight-num">03</span>
+            <h3 class="highlight-title">Payments &amp; GST</h3>
+            <p class="highlight-body">
+              Razorpay checkout &amp; recurring subscriptions, HMAC webhook verification, idempotent entitlements, Hubble RSA gift-card SSO, and Indian GST invoices (PDF + GSTR-1 CSV).
+            </p>
+          </article>
+          <article class="highlight-cell">
+            <span class="highlight-num">04</span>
+            <h3 class="highlight-title">Quality &amp; Mobile</h3>
+            <p class="highlight-body">
+              28 route modules, 55 services, 105 Python test files, Sentry &amp; Ruff; Expo/React Native app on Google Play (<code>com.alvestt.alvesttapp</code>) with biometric lock &amp; OTA updates.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Experience Timeline -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">02</span>
+            <span class="section-tag">EXPERIENCE</span>
+          </div>
+          <h2 id="experience-heading" class="section-title">Production track record</h2>
+        </div>
+
+        <ol class="timeline" aria-label="Work experience">
+          <li class="timeline-item reveal">
+            <div class="timeline-date">
+              <span class="mono-value">Jan 2026 – Dec 2026</span>
+              <span class="timeline-location">Remote / Nagpur</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Software Development Intern — Full-Stack, Backend &amp; Cloud</h3>
+                  <p class="timeline-company">Planitt Solutions Pvt. Ltd.</p>
+                </div>
+                <span class="honor-badge">Rated “Outstanding” on Completion Cert.</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Solo-built the <strong>Alvestt</strong> mobile app (Expo/React Native, biometric lock, SecureStore, push notifications, EAS <code>.aab</code> &amp; OTA updates) and core FastAPI backend (28 route modules, 55 services) serving 6 live asset classes; contributed minor updates to the Next.js web app.
+                </li>
+                <li>
+                  Containerized and deployed 8 microservices on AWS ECS Fargate (<code>ap-south-1</code>, with Spot for ~70% worker savings) behind HTTPS ALB with DocumentDB (TLS), ElastiCache Redis (TLS), Cloud Map, Secrets Manager, EventBridge, Windows EC2 (MT5 forex), and GitHub Actions OIDC → ECR; led zero-downtime Render/Atlas cutover.
+                </li>
+                <li>
+                  Shipped the <strong>Trado AI</strong> assistant on Amazon Bedrock (Nova Pro/Lite/Micro, prompt caching, SSE streaming, chart analysis, Groq fallback, 402 paywall) plus Razorpay subscriptions, HMAC webhooks, Hubble RSA gift SSO, Indian GST billing (PDF + GSTR-1 CSV), Sentry, and 105 Python test files.
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">
+              <span class="mono-value">2025 – 2026</span>
+              <span class="timeline-location">Nagpur</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Live Project Member — BioSecure</h3>
+                  <p class="timeline-company">Crypto Forensic Technology (CFT)</p>
+                </div>
+              </div>
+              <p class="timeline-summary">
+                Delivered <strong>BioSecure</strong> (React, Material-UI, secure auth flows) directly implementing our peer-reviewed IEEE multimodal biometric research paper — integrating facial and fingerprint verification with AES-256 encryption, SHA-256 hashing, and blockchain audit logging.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">
+              <span class="mono-value">2024 (30 days)</span>
+              <span class="timeline-location">Nagpur</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Full-Stack Web Developer Intern</h3>
+                  <p class="timeline-company">TARS Technologies</p>
+                </div>
+              </div>
+              <p class="timeline-summary">
+                Built REST and GraphQL APIs with JWT authentication and RBAC (Passport.js), React UI components, MongoDB/PostgreSQL data layers, and Jest unit/integration tests.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">
+              <span class="mono-value">Aug 2023 – Apr 2024</span>
+              <span class="timeline-location">Nagpur</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Website Manager</h3>
+                  <p class="timeline-company">Jain International School</p>
+                </div>
+              </div>
+              <p class="timeline-summary">
+                Early production ownership: managed the live school web portal via cPanel, delivering UI/UX improvements, performance updates, and ongoing feature requests end-to-end across a 9-month tenure.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 / Selected Projects (Filterable) -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">03</span>
+            <span class="section-tag">SELECTED PROJECTS</span>
+          </div>
+          <div class="projects-header-row">
+            <h2 id="projects-heading" class="section-title">Systems shipped beyond the flagship</h2>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="fintech-cloud" aria-pressed="false">Fintech &amp; Cloud</button>
+              <button type="button" class="filter-btn" data-filter="full-stack" aria-pressed="false">Full-Stack</button>
+              <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">AI / ML</button>
+            </div>
+          </div>
+          <p class="filter-status" id="filter-status" aria-live="polite">Showing 6 of 6 projects</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 01: CoinDCX -->
+          <article class="project-card reveal" data-categories="fintech-cloud ai-ml">
+            <div class="project-card-top">
+              <span class="project-index">01</span>
+              <div class="project-cats">
+                <span class="cat-tag">Fintech &amp; Cloud</span>
+                <span class="cat-tag">AI / ML</span>
+              </div>
+            </div>
+            <h3 class="project-title">CoinDCX Futures Quantitative Signal Engine</h3>
+            <p class="project-desc">
+              24/7 containerized crypto futures engine executing multi-timeframe confluence scans, SOP risk/expectancy gating, ML candidate ranking, automated TP/SL lifecycle tracking, and PDF trade brief generation.
+            </p>
+            <ul class="pill-list project-stack">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Docker</li>
+              <li>AWS ECS Fargate</li>
+              <li>DocumentDB</li>
+              <li>HistGradientBoosting</li>
+              <li>pytest</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/Crypto-coin"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02: Planitt Assessment -->
+          <article class="project-card reveal" data-categories="full-stack fintech-cloud">
+            <div class="project-card-top">
+              <span class="project-index">02</span>
+              <div class="project-cats">
+                <span class="cat-tag">Full-Stack</span>
+                <span class="cat-tag">Fintech &amp; Cloud</span>
+              </div>
+            </div>
+            <h3 class="project-title">Planitt Assessment &amp; Multi-Asset API Suite</h3>
+            <p class="project-desc">
+              Online exam platform with real-time tab-switch and blur violation detection, RBAC, and auto-scoring alongside modular multi-asset backend services (<code>planitt-backend-crypto</code>, <code>Indian-api</code>, <code>MF-api</code>).
+            </p>
+            <ul class="pill-list project-stack">
+              <li>Next.js 16</li>
+              <li>React 19</li>
+              <li>TypeScript</li>
+              <li>NestJS 11</li>
+              <li>Express</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>Docker</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/planitt-assessment"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03: Bhav App -->
+          <article class="project-card reveal" data-categories="fintech-cloud full-stack">
+            <div class="project-card-top">
+              <span class="project-index">03</span>
+              <div class="project-cats">
+                <span class="cat-tag">Fintech &amp; Cloud</span>
+                <span class="cat-tag">Full-Stack</span>
+              </div>
+            </div>
+            <h3 class="project-title">Bhav App — Bullion Trading Platform</h3>
+            <p class="project-desc">
+              Cross-platform iOS, Android, and Web fintech app with dual payment rails (Razorpay + Apple IAP), live Socket.IO market feeds, modular Zustand state, and EAS/Vercel deployments.
+            </p>
+            <ul class="pill-list project-stack">
+              <li>Expo</li>
+              <li>React Native</li>
+              <li>TypeScript</li>
+              <li>Zustand</li>
+              <li>Socket.IO</li>
+              <li>Razorpay</li>
+              <li>Apple IAP</li>
+              <li>EAS</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/Bhav-App"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04: QRDine -->
+          <article class="project-card reveal" data-categories="full-stack">
+            <div class="project-card-top">
+              <span class="project-index">04</span>
+              <div class="project-cats">
+                <span class="cat-tag">Full-Stack</span>
+              </div>
+            </div>
+            <h3 class="project-title">QRDine — Multi-Role QR Cafe SaaS</h3>
+            <p class="project-desc">
+              5-role ordering platform (customer, waiter, kitchen, admin, super-admin) featuring real-time Socket.IO order broadcasting, Cloudinary media uploads, CSV bulk menu import, and multi-cafe analytics.
+            </p>
+            <ul class="pill-list project-stack">
+              <li>Next.js 16</li>
+              <li>Express 5</li>
+              <li>MongoDB</li>
+              <li>Socket.IO</li>
+              <li>Cloudinary</li>
+              <li>JWT</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/Cafe-qr-based-software"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05: Voice-First AI Job Matchmaker -->
+          <article class="project-card reveal" data-categories="ai-ml full-stack">
+            <div class="project-card-top">
+              <span class="project-index">05</span>
+              <div class="project-cats">
+                <span class="cat-tag">AI / ML</span>
+                <span class="cat-tag">Full-Stack</span>
+              </div>
+            </div>
+            <h3 class="project-title">Voice-First AI Job Matchmaker</h3>
+            <p class="project-desc">
+              Multilingual job-matching platform running offline/local speech-to-text (Vosk STT), <code>all-MiniLM-L6-v2</code> embeddings, and geospatial + cosine similarity ranking without external LLM costs.
+            </p>
+            <ul class="pill-list project-stack">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>Vosk STT</li>
+              <li>@xenova/transformers</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/job-matching"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 06: CEO Desk -->
+          <article class="project-card reveal" data-categories="full-stack">
+            <div class="project-card-top">
+              <span class="project-index">06</span>
+              <div class="project-cats">
+                <span class="cat-tag">Full-Stack</span>
+              </div>
+            </div>
+            <h3 class="project-title">CEO Desk — Offline-First Executive OS</h3>
+            <p class="project-desc">
+              Minimal Obsidian &amp; Champagne Gold personal productivity app built offline-first with a daily command center, fuzzy-search notes, 4-quadrant journaling, and weekly insights.
+            </p>
+            <ul class="pill-list project-stack">
+              <li>React Native (Expo)</li>
+              <li>TypeScript</li>
+              <li>SQLite</li>
+            </ul>
+            <div class="project-footer">
+              <a
+                href="https://github.com/MrDevashish-777/ceo-desk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Technical Stack Matrix -->
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">04</span>
+            <span class="section-tag">TECHNICAL STACK</span>
+          </div>
+          <h2 id="stack-heading" class="section-title">Languages, cloud &amp; tooling</h2>
+        </div>
+
+        <div class="stack-matrix reveal">
+          <div class="stack-group">
+            <h3 class="stack-group-title">Languages</h3>
+            <ul class="pill-list">
+              <li>Python</li>
+              <li>TypeScript</li>
+              <li>JavaScript (ES6+)</li>
+              <li>SQL</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-group-title">Backend &amp; APIs</h3>
+            <ul class="pill-list">
+              <li>FastAPI</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>NestJS</li>
+              <li>RESTful APIs</li>
+              <li>GraphQL</li>
+              <li>SSE Streaming</li>
+              <li>WebSockets</li>
+              <li>Socket.IO</li>
+              <li>APScheduler</li>
+              <li>JWT</li>
+              <li>OAuth 2.0</li>
+              <li>RBAC</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-group-title">Frontend &amp; Mobile</h3>
+            <ul class="pill-list">
+              <li>React.js</li>
+              <li>Next.js (15/16)</li>
+              <li>React Native</li>
+              <li>Expo (Router, EAS, OTA)</li>
+              <li>Tailwind CSS</li>
+              <li>Zustand</li>
+              <li>Dash / Plotly</li>
+              <li>Material-UI</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-group-title">Cloud &amp; DevOps (AWS)</h3>
+            <ul class="pill-list">
+              <li>ECS Fargate</li>
+              <li>Fargate Spot</li>
+              <li>DocumentDB</li>
+              <li>ElastiCache Redis</li>
+              <li>Bedrock</li>
+              <li>ECR</li>
+              <li>ALB</li>
+              <li>Cloud Map</li>
+              <li>Secrets Manager</li>
+              <li>EventBridge</li>
+              <li>IAM</li>
+              <li>EC2</li>
+              <li>CloudWatch</li>
+              <li>ACM</li>
+              <li>WAF</li>
+              <li>Docker &amp; Compose</li>
+              <li>Kubernetes</li>
+              <li>GitHub Actions (OIDC)</li>
+              <li>Render</li>
+              <li>Vercel</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-group-title">Databases &amp; Caching</h3>
+            <ul class="pill-list">
+              <li>MongoDB</li>
+              <li>AWS DocumentDB</li>
+              <li>PostgreSQL</li>
+              <li>Redis</li>
+              <li>Firestore</li>
+              <li>SQLite</li>
+              <li>Motor</li>
+              <li>Mongoose</li>
+              <li>SQLAlchemy</li>
+              <li>Drizzle ORM</li>
+              <li>Alembic</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3 class="stack-group-title">AI / ML, Payments &amp; Quality</h3>
+            <ul class="pill-list">
+              <li>Amazon Bedrock (Nova Pro/Lite/Micro)</li>
+              <li>Prompt Caching</li>
+              <li>Groq</li>
+              <li>LLaMA 3 (Ollama)</li>
+              <li>scikit-learn</li>
+              <li>HistGradientBoosting</li>
+              <li>LightGBM</li>
+              <li>Transformers</li>
+              <li>DeepFace</li>
+              <li>Razorpay (Subscriptions, Webhooks)</li>
+              <li>Apple IAP</li>
+              <li>GST Billing</li>
+              <li>Sentry</li>
+              <li>pytest</li>
+              <li>Jest</li>
+              <li>Ruff</li>
+              <li>mypy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Research & Education -->
+    <section class="section" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">05</span>
+            <span class="section-tag">RESEARCH &amp; EDUCATION</span>
+          </div>
+          <h2 id="research-heading" class="section-title">Peer-reviewed work &amp; academics</h2>
+        </div>
+
+        <div class="research-grid">
+          <!-- IEEE Publication Card -->
+          <article class="publication-card reveal">
+            <div class="pub-top">
+              <span class="pub-badge">IEEE Xplore · Mar 2026</span>
+              <span class="pub-venue">2025 IEEE REACS · Gwalior (Dec 2025)</span>
+            </div>
+
+            <h3 class="pub-title">
+              A Hybrid Identity Authentication System Using Deep Learning for Biometric and Facial Recognition
+            </h3>
+
+            <div class="pub-metric-row">
+              <span class="pub-metric-value">99.99%</span>
+              <span class="pub-metric-label">Multimodal biometric fusion accuracy achieved across facial &amp; fingerprint authentication</span>
+            </div>
+
+            <p class="pub-body">
+              Combines deep facial recognition pipelines (<strong>DeepFace</strong>, <strong>ResNet50</strong>, <strong>MobileFaceNet</strong>) with <strong>HOG</strong> and cosine similarity matching, backed by <strong>AES-256</strong> encryption, <strong>SHA-256</strong> hashing, and an immutable blockchain audit trail. Implemented in production inside the BioSecure platform at CFT.
+            </p>
+
+            <div class="pub-footer">
+              <span class="pub-doi-label">DOI:</span>
+              <a
+                href="https://doi.org/10.1109/REACS67479.2025.11413278"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pub-doi-link"
+              >
+                <span>10.1109/REACS67479.2025.11413278</span>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Education, Certification & Leadership -->
+          <aside class="education-card reveal" aria-label="Education, certifications, and leadership">
+            <div class="edu-block">
+              <span class="mono-label">DEGREE</span>
+              <h3 class="edu-title">B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="edu-school">S.B. Jain Institute of Technology, Management &amp; Research, Nagpur</p>
+              <div class="edu-meta-row">
+                <span class="mono-value">2022 – 2026</span>
+                <span class="edu-cgpa">CGPA 8.55 / 10</span>
+              </div>
+              <p class="edu-note">Graduated Summer 2026 · HSC 77.5% (2022) · SSC 88.6% (2020)</p>
+            </div>
+
+            <div class="edu-divider" aria-hidden="true"></div>
+
+            <div class="edu-block">
+              <span class="mono-label">CERTIFICATION</span>
+              <p class="edu-item-title">NPTEL 2024 — Design &amp; Analysis of Algorithms (IIT)</p>
+            </div>
+
+            <div class="edu-divider" aria-hidden="true"></div>
+
+            <div class="edu-block">
+              <span class="mono-label">LEADERSHIP</span>
+              <ul class="edu-list">
+                <li><strong>Technical Head</strong> · IEEE SBJITMR Student Chapter (2023–24)</li>
+                <li><strong>Vice President</strong> · Neev Forum, SBJITMR (2022–23)</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="section-eyebrow">
+            <span class="section-index">06</span>
+            <span class="section-tag">CONTACT</span>
+          </div>
+
+          <h2 id="contact-heading" class="contact-title">Let’s build something reliable.</h2>
+
+          <p class="contact-lead">
+            Open to Full-Time <strong>SDE-1</strong>, <strong>Full-Stack</strong>, <strong>Backend</strong>, <strong>Cloud/DevOps</strong> &amp; <strong>Applied AI</strong> roles — Nagpur, Pune, Bengaluru, Hyderabad, or Remote.
+          </p>
+
+          <div class="contact-cta-row">
+            <a href="mailto:devashishpillay777@gmail.com" class="btn btn-primary">
+              <span>Email Devashish</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-outline copy-email-trigger"
+              data-email="devashishpillay777@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="copy-label">Copy Email</span>
+            </button>
+
+            <a
+              href="assets/T_Devashish_Pillay_Resume_2026.pdf"
+              download="T_Devashish_Pillay_Resume_2026.pdf"
+              class="btn btn-outline"
+            >
+              <span>Download Resume PDF</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="contact-details-strip">
+            <a href="mailto:devashishpillay777@gmail.com" class="contact-detail">
+              <span class="mono-label">EMAIL</span>
+              <span class="mono-value">devashishpillay777@gmail.com</span>
+            </a>
+            <a href="tel:+917499223329" class="contact-detail">
+              <span class="mono-label">PHONE</span>
+              <span class="mono-value">+91 7499223329</span>
+            </a>
+            <a href="https://github.com/MrDevashish-777" target="_blank" rel="noopener noreferrer" class="contact-detail">
+              <span class="mono-label">GITHUB</span>
+              <span class="mono-value">github.com/MrDevashish-777</span>
+            </a>
+            <a href="https://www.linkedin.com/in/devashishpillay/" target="_blank" rel="noopener noreferrer" class="contact-detail">
+              <span class="mono-label">LINKEDIN</span>
+              <span class="mono-value">linkedin.com/in/devashishpillay</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 T. Devashish Pillay · Built for instant deployment on Vercel.</p>
+      <a href="#top" class="footer-top-link">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Live Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message">Email copied to clipboard</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
