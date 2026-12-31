@@ -85,12 +85,12 @@
       id: 'clients',
       badge: 'Edge · Cross-Platform Clients',
       title: 'Clients (Expo App / Next.js Web)',
-      endpoint: 'alvestt.com · Play Store: com.alvestt.alvesttapp',
+      endpoint: 'Web App · Android (Google Play) · iOS',
       ownership:
         'Solo-built the cross-platform mobile application end-to-end (Expo/React Native, biometric lock, SecureStore, push notifications, EAS .aab builds & OTA updates). Contributed minor updates to the Next.js web frontend.',
       stack: ['Expo', 'React Native', 'TypeScript', 'Next.js', 'SecureStore', 'EAS / OTA'],
       details: [
-        'Published Android build (com.alvestt.alvesttapp) on Google Play Store with biometric app lock.',
+        'Published the production Android build on Google Play Store with biometric app lock.',
         'Consumes unified REST APIs and real-time Server-Sent Events (SSE) streams from Trado AI.',
         'Supports over-the-air (OTA) patches for rapid bug fixes without full store resubmissions.'
       ],
@@ -101,12 +101,12 @@
       id: 'alb',
       badge: 'Ingress · TLS & Routing',
       title: 'ALB (HTTPS / ACM)',
-      endpoint: 'api.planitt.in · chat.planitt.in',
+      endpoint: 'HTTPS API Ingress · SSE Chat Ingress',
       ownership:
         'Solo-configured the internet-facing Application Load Balancer, ACM TLS certificates, path/host routing rules, WAF protection layer, and health-check target groups into private ECS subnets.',
       stack: ['AWS ALB', 'ACM TLS', 'AWS WAF', 'Route Rules', 'Private Subnets'],
       details: [
-        'Terminates HTTPS cleanly and routes api.planitt.in to appbackend and chat.planitt.in to trado-backend.',
+        'Terminates HTTPS cleanly and routes API traffic to appbackend and streaming AI traffic to trado-backend.',
         'Isolates compute tasks inside private subnets with no direct public task exposure.',
         'Enabled zero-downtime DNS/traffic cutover from Render and MongoDB Atlas onto AWS.'
       ],
@@ -117,7 +117,7 @@
       id: 'appbackend',
       badge: 'ECS Fargate · Core API',
       title: 'appbackend (FastAPI)',
-      endpoint: 'api.planitt.in → ECS Fargate Service',
+      endpoint: 'HTTPS API Ingress → ECS Fargate Service',
       ownership:
         'Solo-designed, built, tested, containerized, and deployed the entire core FastAPI backend — auth, signals, subscriptions, billing, GST invoicing, referrals, and admin APIs.',
       stack: ['Python', 'FastAPI', 'Motor', 'Redis', 'APScheduler', 'Sentry', 'pytest', 'Ruff'],
@@ -133,7 +133,7 @@
       id: 'trado',
       badge: 'ECS Fargate · Applied AI',
       title: 'trado-backend (Amazon Bedrock)',
-      endpoint: 'chat.planitt.in → ECS Fargate Service',
+      endpoint: 'SSE Chat Ingress → ECS Fargate Service',
       ownership:
         'Solo-built the entitlement-aware conversational AI service from prompt architecture and intent routing to streaming delivery, multimodal chart analysis, and billing enforcement.',
       stack: ['Amazon Bedrock', 'Nova Pro/Lite/Micro', 'Prompt Caching', 'SSE', 'Groq Fallback'],
@@ -200,10 +200,10 @@
       endpoint: 'Checkout · Webhooks · GSTR-1 Export',
       ownership:
         'Solo-implemented the complete monetization and Indian tax compliance stack — checkout, recurring subscriptions, webhook security, gift-card SSO, and automated tax invoices.',
-      stack: ['Razorpay', 'HMAC Webhooks', 'RSA SSO (Hubble)', 'PDF Invoices', 'GSTR-1 CSV'],
+      stack: ['Razorpay', 'HMAC Webhooks', 'Partner SSO (RSA)', 'PDF Invoices', 'GSTR-1 CSV'],
       details: [
         'Verifies Razorpay webhook signatures via HMAC and applies idempotent entitlement activation.',
-        'Supports referral discounts and Hubble gift-card SSO using RSA signatures.',
+        'Supports referral discounts and third-party gift-card SSO using RSA-signed tokens.',
         'Calculates CGST/SGST/IGST, generates PDF tax invoices, exports GSTR-1 B2C CSVs, and dispatches email/SMS.'
       ],
       impact:

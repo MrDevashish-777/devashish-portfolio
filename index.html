@@ -328,8 +328,8 @@
                 </a>
               </div>
               <div class="case-meta-item">
-                <span class="mono-label">ANDROID APP</span>
-                <span class="mono-value">com.alvestt.alvesttapp</span>
+                <span class="mono-label">MOBILE APP</span>
+                <span class="mono-value">Google Play (Live)</span>
               </div>
               <div class="case-meta-item">
                 <span class="mono-label">CLOUD REGION</span>
@@ -377,7 +377,7 @@
                       <span class="node-chip">iOS · Android · Web</span>
                     </span>
                     <span class="node-title">Expo App / Next.js Web</span>
-                    <span class="node-sub">alvestt.com · com.alvestt.alvesttapp</span>
+                    <span class="node-sub">Web · Android (Google Play) · iOS</span>
                   </button>
 
                   <button
@@ -391,7 +391,7 @@
                       <span class="node-chip">HTTPS · ACM · WAF</span>
                     </span>
                     <span class="node-title">ALB (HTTPS / ACM)</span>
-                    <span class="node-sub">api.planitt.in · chat.planitt.in</span>
+                    <span class="node-sub">HTTPS API Ingress · SSE Streaming</span>
                   </button>
                   </div>
                 </div>
@@ -538,7 +538,7 @@
               </div>
 
               <h3 class="inspector-title" id="inspector-title">appbackend (FastAPI)</h3>
-              <p class="inspector-endpoint" id="inspector-endpoint">api.planitt.in → ECS Service</p>
+              <p class="inspector-endpoint" id="inspector-endpoint">HTTPS API Ingress → ECS Service</p>
 
               <div class="inspector-block">
                 <h4 class="inspector-label">Solo Ownership</h4>
@@ -594,14 +594,14 @@
             <span class="highlight-num">03</span>
             <h3 class="highlight-title">Payments &amp; GST</h3>
             <p class="highlight-body">
-              Razorpay checkout &amp; recurring subscriptions, HMAC webhook verification, idempotent entitlements, Hubble RSA gift-card SSO, and Indian GST invoices (PDF + GSTR-1 CSV).
+              Razorpay checkout &amp; recurring subscriptions, HMAC webhook verification, idempotent entitlements, partner gift-card SSO (RSA), and Indian GST invoices (PDF + GSTR-1 CSV).
             </p>
           </article>
           <article class="highlight-cell">
             <span class="highlight-num">04</span>
             <h3 class="highlight-title">Quality &amp; Mobile</h3>
             <p class="highlight-body">
-              28 route modules, 55 services, 105 Python test files, Sentry &amp; Ruff; Expo/React Native app on Google Play (<code>com.alvestt.alvesttapp</code>) with biometric lock &amp; OTA updates.
+              28 route modules, 55 services, 105 Python test files, Sentry &amp; Ruff; Expo/React Native app shipped to Google Play with biometric lock, SecureStore &amp; OTA updates.
             </p>
           </article>
         </div>
@@ -641,7 +641,7 @@
                   Containerized and deployed 8 microservices on AWS ECS Fargate (<code>ap-south-1</code>, with Spot for ~70% worker savings) behind HTTPS ALB with DocumentDB (TLS), ElastiCache Redis (TLS), Cloud Map, Secrets Manager, EventBridge, Windows EC2 (MT5 forex), and GitHub Actions OIDC → ECR; led zero-downtime Render/Atlas cutover.
                 </li>
                 <li>
-                  Shipped the <strong>Trado AI</strong> assistant on Amazon Bedrock (Nova Pro/Lite/Micro, prompt caching, SSE streaming, chart analysis, Groq fallback, 402 paywall) plus Razorpay subscriptions, HMAC webhooks, Hubble RSA gift SSO, Indian GST billing (PDF + GSTR-1 CSV), Sentry, and 105 Python test files.
+                  Shipped the <strong>Trado AI</strong> assistant on Amazon Bedrock (Nova Pro/Lite/Micro, prompt caching, SSE streaming, chart analysis, Groq fallback, 402 paywall) plus Razorpay subscriptions, HMAC webhooks, partner gift-card SSO (RSA), Indian GST billing (PDF + GSTR-1 CSV), Sentry, and 105 Python test files.
                 </li>
               </ul>
             </div>
