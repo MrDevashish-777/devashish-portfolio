@@ -179,19 +179,19 @@
     },
     {
       id: 'pipelines',
-      badge: 'Workers · Fargate Spot + EC2',
+      badge: 'Workers · ECS Fargate + EC2',
       title: '6 Asset Pipelines',
-      endpoint: 'EventBridge → Fargate Spot & Windows EC2 (MT5)',
+      endpoint: 'EventBridge → ECS Fargate & Windows EC2 (MT5)',
       ownership:
-        'Solo-containerized and orchestrated all 6 live market ingestion and signal worker pipelines across equities, derivatives, crypto futures, mutual funds, IPOs, and forex.',
-      stack: ['Fargate Spot', 'EventBridge', 'Windows EC2 (MT5)', 'Docker', 'Python'],
+        'Containerized and orchestrated all 6 live market ingestion and signal worker pipelines across equities, derivatives, crypto futures, mutual funds, IPOs, and forex.',
+      stack: ['ECS Fargate', 'EventBridge', 'Windows EC2 (MT5)', 'Docker', 'Python'],
       details: [
         'Covers NSE/BSE Equities, F&O, Crypto Futures, Mutual Funds, IPO, and Forex (MetaTrader 5).',
-        'Runs scheduled jobs and continuous workers on Fargate Spot alongside Windows EC2 for MT5 forex feeds.',
+        'Runs scheduled jobs and continuous workers on AWS ECS Fargate alongside Windows EC2 for MT5 forex feeds.',
         'Publishes normalized live signals directly into DocumentDB and refreshes Redis caches.'
       ],
       impact:
-        'Achieves ~70% worker compute cost savings with Fargate Spot while keeping 6 distinct asset classes live around the clock.'
+        'Keeps 6 distinct asset classes live around the clock inside a 10-service production ECS Fargate cluster.'
     },
     {
       id: 'payments',
@@ -218,7 +218,7 @@
         'Solo-authored the containerized build and deployment pipelines using short-lived IAM credentials via GitHub Actions OIDC federation — zero static AWS keys stored in repository secrets.',
       stack: ['GitHub Actions', 'OIDC', 'AWS IAM', 'ECR', 'Docker', 'CloudWatch'],
       details: [
-        'Builds and tags Docker images for 8 microservices and pushes directly to Amazon ECR.',
+        'Builds and tags Docker images for ECS Fargate microservices and pushes directly to Amazon ECR.',
         'Triggers rolling ECS Fargate service deployments with automated health verification.',
         'Pairs with CloudWatch logs and Sentry alerts for post-deploy visibility.'
       ],
