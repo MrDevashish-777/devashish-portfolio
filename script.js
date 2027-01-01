@@ -138,7 +138,7 @@
         'Solo-built the entitlement-aware conversational AI service from prompt architecture and intent routing to streaming delivery, multimodal chart analysis, and billing enforcement.',
       stack: ['Amazon Bedrock', 'Nova Pro/Lite/Micro', 'Prompt Caching', 'SSE', 'Groq Fallback'],
       details: [
-        'Routes queries across Nova Pro/Lite/Micro with prompt caching for 10× cheaper prefix reads.',
+        'Routes queries across Nova Pro/Lite/Micro with prompt caching to reduce repeated input token cost.',
         'Streams responses over SSE, analyzes uploaded chart screenshots, and grounds answers in MongoDB signals.',
         'Automatic Groq fallback path plus atomic credit metering with strict HTTP 402 paywall enforcement.'
       ],
